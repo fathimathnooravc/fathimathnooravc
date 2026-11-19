@@ -6,12 +6,6 @@
   Transforming Data into Meaningful Insights
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-164E50?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-164E50?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Excel-164E50?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-164E50?style=flat-square&logo=powerbi&logoColor=white"/>
-</p>
 
 ---
 
@@ -50,7 +44,7 @@
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Statistical Analysis
-- Machine Learning
+  
 
 ### Featured Projects
 
