@@ -1,62 +1,72 @@
-<h1 align="center">Hi I'm Fathimath Noora</h1>
+<!-- PROFILE HEADER -->
+<div align="center">
 
-<h3 align="center">Data Analyst</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1120&height=160&section=header" width="100%" />
 
-<p align="center">
-  Transforming Data into Meaningful Insights
+<h1>Hi, I'm Fathimath Noora 👋</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Data+Analyst;Turning+Data+into+Meaningful+Insights" alt="Typing SVG" />
+
+<p>
+  <img src="https://img.shields.io/badge/Data%20Analytics-0B1120?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BCA%20Graduate-1E3A8A?style=for-the-badge" />
 </p>
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 BCA Graduate
+- 📊 Interested in Data Analytics and Data Visualization
+- 🐍 Working with Python, Pandas and NumPy
+- 🗄️ Learning and practising SQL
+- 📈 Exploring Power BI and Microsoft Excel
+- 💡 Passionate about turning data into meaningful insights
+
+---
+
+## 🛠️ Technical Skills
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0B1120?style=for-the-badge&logo=python&logoColor=60A5FA" />
+  <img src="https://img.shields.io/badge/SQL-1E3A8A?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-0B1120?style=for-the-badge&logo=microsoftexcel&logoColor=60A5FA" />
+  <img src="https://img.shields.io/badge/Power%20BI-1E3A8A?style=for-the-badge&logo=powerbi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-0B1120?style=for-the-badge&logo=pandas&logoColor=60A5FA" />
+  <img src="https://img.shields.io/badge/NumPy-1E3A8A?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-0B1120?style=for-the-badge" />
+</p>
+
+---
+
+## 📂 Projects
+
+### 🛍️ Retail Sales Analysis
+
+A Python-based project focused on analysing retail sales data and extracting useful business insights.
+
+**Tools:** Python, Matplotlib
+
 
 
 ---
 
-### Technical Skills
+## 📫 Connect With Me
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python" height="22"/>
-  <strong> Python</strong>
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql" height="22"/>
-  <strong> SQL</strong>
-  &nbsp;&nbsp;
-  <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" height="22"/>
-  <strong> Microsoft Excel</strong>
-</p>
-
-<p align="left">
-  <img src="https://img.icons8.com/color/48/power-bi.png" height="22"/>
-  <strong> Power BI</strong>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/pandas/150458" height="22"/>
-  <strong> Pandas</strong>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/numpy/013243" height="22"/>
-  <strong> NumPy</strong>
-</p>
-
-<p align="left">
-  <img src="https://cdn.simpleicons.org/matplotlib/11557C" height="22"/>
-  <strong> Matplotlib</strong>
-</p>
-
-### Areas of Interest
-
-- Data Cleaning & Preparation
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Statistical Analysis
-  
-
-### Featured Projects
-
-- Retail Sales Analysis
-
-### Connect With Me
-
-<p align="left">
-  <a href="https://github.com/fathimathnooravc">
-    <img src="https://img.shields.io/badge/GitHub-263238?style=flat-square&logo=github&logoColor=white"/>
-  </a>
+<p>
   <a href="https://www.linkedin.com/in/fathimath-noora-vc-87a7b1386">
-    <img src="https://img.shields.io/badge/LinkedIn-164E50?style=flat-square&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=60A5FA" />
   </a>
 </p>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1120&height=100&section=footer" width="100%" />
+
+<i>Turning data into insights, one project at a time.</i>
+
+</div>
