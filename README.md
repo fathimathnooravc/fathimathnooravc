@@ -54,7 +54,7 @@
 
 
 
-## ✨ FEATURED PROJECT
+## FEATURED PROJECT
 
 </div>
 
