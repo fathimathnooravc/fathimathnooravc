@@ -54,30 +54,55 @@
 
 
 
-## FEATURED PROJECT
 
-</div>
 
-### 📊 Retail Sales Analysis | Exploratory Data Analysis
 
-An Exploratory Data Analysis (EDA) project focused on analyzing retail sales data to identify sales trends, understand customer purchasing patterns, and extract meaningful business insights.
+<h2 align="center">FEATURED PROJECTS</h2>
 
-**🛠️ Technologies Used**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Python`  `Matplotlib`
+<h3>📊 Retail Sales Analysis</h3>
 
-**📌 Project Highlights**
-- Data cleaning and preprocessing
-- Exploratory data analysis
-- Sales trend analysis
-- Data visualization
-- Business insights
+An exploratory data analysis project focused on identifying sales trends and understanding business performance.
 
-<div align="center">
+**Tools Used**
+- Python
+- Matplotlib
 
-[![VIEW PROJECT](https://img.shields.io/badge/VIEW_PROJECT-6C4AB6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fathimathnooravc/Retail-Sales-Analysis)
+<p align="center">
+<a href="https://github.com/fathimathnooravc/Retail_Sales_Analysis">View Project →</a>
+</p>
 
-</div>
+</td>
+<td width="50%" valign="top">
+
+<h3>💳 Credit Card Fraud Detection</h3>
+
+A machine learning classification project focused on identifying fraudulent credit card transactions.
+
+**Tools Used**
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+
+## Algorithm Performance
+
+<p align="center">
+<img src="https://img.shields.io/badge/Logistic_Regression-98%25_Accuracy-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Random_Forest-99.95%25_Accuracy-15803D?style=for-the-badge" />
+</p>
+<p align="center">
+<a href="https://github.com/fathimathnooravc/Credit_Card_Fraud_Detection">View Project →</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+
 ---
 
 🤝 Connect with Me
