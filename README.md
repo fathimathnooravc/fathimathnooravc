@@ -14,19 +14,16 @@
 
 </div>
 
----
+----
 
-## 👩‍💻 About Me
+## Profile Overview
+<p style="font-weight:400;">
+BCA graduate focused on Data Analytics, with practical knowledge of Python, SQL, data manipulation, and visualization. Interested in exploring data, identifying patterns, and transforming raw data into meaningful insights through real-world projects.
+</p>
 
-- 🎓 BCA Graduate
-- 📊 Interested in Data Analytics and Data Visualization
-- 🐍 Working with Python, Pandas and NumPy
-- 🗄️ Learning and practising SQL
-- 📈 Exploring Power BI and Microsoft Excel
-- 💡 Passionate about turning data into meaningful insights
-
----
 <div align="center">
+
+---
 
 ## 🛠️ MY TOOLKIT
 
@@ -52,12 +49,9 @@
 
 </div>
 
+---
 
-
-
-
-
-<h2 align="center">FEATURED PROJECTS</h2>
+<h2 align="center">📂 FEATURED PROJECTS</h2>
 
 <table>
 <tr>
@@ -67,9 +61,10 @@
 
 An exploratory data analysis project focused on identifying sales trends and understanding business performance.
 
-**Tools Used**
-- Python
-- Matplotlib
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
 <p align="center">
 <a href="https://github.com/fathimathnooravc/Retail_Sales_Analysis">View Project →</a>
@@ -82,11 +77,13 @@ An exploratory data analysis project focused on identifying sales trends and und
 
 A machine learning classification project focused on identifying fraudulent credit card transactions.
 
-**Tools Used**
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
 
 ## Algorithm Performance
 
@@ -101,6 +98,14 @@ A machine learning classification project focused on identifying fraudulent cred
 </td>
 </tr>
 </table>
+
+
+---
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=fathimathnooravc&theme=midnight-purple&background=000000&hide_border=true" />
+
+</div>
 
 
 ---
