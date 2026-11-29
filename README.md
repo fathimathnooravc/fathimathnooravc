@@ -16,7 +16,7 @@
 
 ----
 
-## Profile Overview
+<img src="https://img.shields.io/badge/📌_PROFILE_OVERVIEW-DCEBFF?style=for-the-badge&labelColor=DCEBFF&color=DCEBFF" />
 <p style="font-weight:400;">
 BCA graduate focused on Data Analytics, with practical knowledge of Python, SQL, data manipulation, and visualization. Interested in exploring data, identifying patterns, and transforming raw data into meaningful insights through real-world projects.
 </p>
@@ -24,8 +24,9 @@ BCA graduate focused on Data Analytics, with practical knowledge of Python, SQL,
 <div align="center">
 
 ---
-
-## 🛠️ MY TOOLKIT
+<p align="center">
+<img src="https://img.shields.io/badge/⚙️_MY_TOOLKIT-DCEBFF?style=for-the-badge&labelColor=DCEBFF&color=DCEBFF" />
+</p>
 
 <a href="https://github.com/fathimathnooravc/Retail-Sales-Analysis">
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -51,7 +52,9 @@ BCA graduate focused on Data Analytics, with practical knowledge of Python, SQL,
 
 ---
 
-<h2 align="center">📂 FEATURED PROJECTS</h2>
+<p align="center">
+<img src="https://img.shields.io/badge/📂_FEATURED_PROJECTS-DCEBFF?style=for-the-badge&labelColor=DCEBFF&color=DCEBFF" />
+</p>
 
 <table>
 <tr>
@@ -83,6 +86,7 @@ A machine learning classification project focused on identifying fraudulent cred
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />  
 </p>
 
 ## Algorithm Performance
@@ -97,7 +101,36 @@ A machine learning classification project focused on identifying fraudulent cred
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏠 House Price Prediction</h3>
+
+<p>A machine learning regression project focused on predicting house prices using the California Housing dataset.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />  
+</p>
+
+<h3>Algorithm Performance</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/RANDOM_FOREST-15803D?style=for-the-badge" />
+<img src="https://img.shields.io/badge/R²_SCORE-80.66%25-2563EB?style=for-the-badge" />
+</p>
+
+<p align="center">
+<a href="https://github.com/fathimathnooravc/House_Price_Prediction">View Project →</a>
+</p>
+
+</td>
+</tr>
 </table>
+
 
 
 ---
@@ -109,8 +142,9 @@ A machine learning classification project focused on identifying fraudulent cred
 
 
 ---
-
-🤝 Connect with Me
+<p align="left">
+<img src="https://img.shields.io/badge/🤝_CONNECT_WITH_ME-DCEBFF?style=for-the-badge&labelColor=DCEBFF&color=DCEBFF" />
+</p>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/fathimath-noora-vc-87a7b1386">
