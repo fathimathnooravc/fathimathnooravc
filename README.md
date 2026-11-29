@@ -89,7 +89,7 @@ A machine learning classification project focused on identifying fraudulent cred
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />  
 </p>
 
-## Algorithm Performance
+<h3>Algorithm Performance</h3>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Logistic_Regression-98%25_Accuracy-2563EB?style=for-the-badge" />
