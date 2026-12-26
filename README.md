@@ -128,6 +128,33 @@ A machine learning classification project focused on identifying fraudulent cred
 </p>
 
 </td>
+<td width="50%" valign="top">
+
+<h3>📊 Customer Churn Prediction</h3>
+
+<p>
+A machine learning classification project focused on predicting customer churn in the telecommunications industry.
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge"/>
+</p>
+
+<h3>Algorithm Performance</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/LOGISTIC_REGRESSION-80.70%25_ACCURACY-2196F3?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/fathimathnooravc/Customer-Churn-Prediction">View Project →</a>
+</p>
+
+</td>
 </tr>
 </table>
 
