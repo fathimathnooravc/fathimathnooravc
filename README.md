@@ -64,7 +64,7 @@ BCA graduate focused on Data Analytics, with practical knowledge of Python, SQL,
 
 An exploratory data analysis project focused on identifying sales trends and understanding business performance.
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
 </p>
@@ -81,7 +81,7 @@ An exploratory data analysis project focused on identifying sales trends and und
 A machine learning classification project focused on identifying fraudulent credit card transactions.
 
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
@@ -101,6 +101,7 @@ A machine learning classification project focused on identifying fraudulent cred
 
 </td>
 </tr>
+<tr></tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -136,7 +137,7 @@ A machine learning classification project focused on identifying fraudulent cred
 A machine learning classification project focused on predicting customer churn in the telecommunications industry.
 </p>
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
